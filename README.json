@@ -49,7 +49,7 @@
             "open_issues": 1,
             "owner": "kvnxiao",
             "repo": "tauri-nextjs-template",
-            "stars": 693,
+            "stars": 691,
             "topics": [
               "biome",
               "biomejs",
@@ -139,8 +139,8 @@
             "id": 1029852994,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T13:48:57Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T21:34:29Z",
+            "open_issues": 4,
             "owner": "dannysmith",
             "repo": "tauri-template",
             "stars": 323,
@@ -160,7 +160,7 @@
             "id": 420092493,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T00:37:11Z",
+            "last_commit": "2026-12-02T09:13:55Z",
             "open_issues": 1,
             "owner": "AR10Dev",
             "repo": "tauri-solid-ts-tailwind-vite",
@@ -198,7 +198,7 @@
             "open_issues": 1,
             "owner": "MrLightful",
             "repo": "create-tauri-react",
-            "stars": 241,
+            "stars": 242,
             "topics": [
               "desktop",
               "react",
@@ -437,7 +437,7 @@
             "open_issues": 5,
             "owner": "fridzema",
             "repo": "oxide-dock",
-            "stars": 109,
+            "stars": 110,
             "topics": [
               "boilerplate",
               "bun",
@@ -601,7 +601,7 @@
             "id": 1126651275,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T23:59:50Z",
+            "last_commit": "2026-12-01T23:36:30Z",
             "open_issues": 1,
             "owner": "kvnxiao",
             "repo": "tauri-tanstack-start-react-template",
@@ -638,7 +638,7 @@
             "open_issues": 2,
             "owner": "fudanglp",
             "repo": "tauri-fastapi-full-stack-template",
-            "stars": 30,
+            "stars": 31,
             "topics": [
               "boilerplate",
               "cross-platform",
@@ -730,11 +730,11 @@
             "id": 450890277,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T10:49:01Z",
-            "open_issues": 466,
+            "last_commit": "2026-12-02T11:58:10Z",
+            "open_issues": 467,
             "owner": "tauri-apps",
             "repo": "plugins-workspace",
-            "stars": 1854,
+            "stars": 1856,
             "topics": [
               "hacktoberfest",
               "tauri",
@@ -969,7 +969,7 @@
             "open_issues": 7,
             "owner": "MnlPhlp",
             "repo": "tauri-plugin-blec",
-            "stars": 230,
+            "stars": 231,
             "topics": []
           },
           "first_seen": "2026-08-28T14:19:57.640Z"
@@ -1303,27 +1303,6 @@
         },
         {
           "node_type": "item",
-          "title": "tauri-plugin-network",
-          "description": "Tools for reading network information and scanning network.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Tauri plugin for network (scanning, detection)",
-            "homepage": null,
-            "id": 678317896,
-            "language": "Rust",
-            "license": "MIT",
-            "last_commit": "2025-03-26T05:58:40Z",
-            "open_issues": 3,
-            "owner": "HuakunShen",
-            "repo": "tauri-plugin-network",
-            "stars": 128,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T14:19:57.640Z"
-        },
-        {
-          "node_type": "item",
           "title": "tauri-plugin-cache",
           "description": "Advanced disk caching solution with memory layer, TTL management, compression support, and cross-platform compatibility for desktop and mobile.",
           "children": [],
@@ -1338,7 +1317,7 @@
             "open_issues": 1,
             "owner": "Taiizor",
             "repo": "tauri-plugin-cache",
-            "stars": 127,
+            "stars": 128,
             "topics": [
               "auto-cleanup",
               "cache",
@@ -1360,6 +1339,27 @@
               "ttl",
               "typescript"
             ]
+          },
+          "first_seen": "2026-08-28T14:19:57.640Z"
+        },
+        {
+          "node_type": "item",
+          "title": "tauri-plugin-network",
+          "description": "Tools for reading network information and scanning network.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Tauri plugin for network (scanning, detection)",
+            "homepage": null,
+            "id": 678317896,
+            "language": "Rust",
+            "license": "MIT",
+            "last_commit": "2025-03-26T05:58:40Z",
+            "open_issues": 3,
+            "owner": "HuakunShen",
+            "repo": "tauri-plugin-network",
+            "stars": 128,
+            "topics": []
           },
           "first_seen": "2026-08-28T14:19:57.640Z"
         },
@@ -1428,8 +1428,8 @@
             "id": 1118411810,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T04:20:27Z",
-            "open_issues": 11,
+            "last_commit": "2026-12-03T00:15:24Z",
+            "open_issues": 15,
             "owner": "cyberlife-coder",
             "repo": "VelesDB",
             "stars": 105,
@@ -1737,7 +1737,7 @@
             "open_issues": 0,
             "owner": "edisdev",
             "repo": "tauri-plugin-device-info",
-            "stars": 42,
+            "stars": 43,
             "topics": [
               "android",
               "desk",
@@ -2138,11 +2138,11 @@
             "id": 562488334,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-01T01:11:58Z",
+            "last_commit": "2026-12-02T02:17:50Z",
             "open_issues": 4,
             "owner": "specta-rs",
             "repo": "tauri-specta",
-            "stars": 824,
+            "stars": 825,
             "topics": [
               "rspc",
               "specta",
@@ -2194,7 +2194,7 @@
             "open_issues": 20,
             "owner": "hypothesi",
             "repo": "mcp-server-tauri",
-            "stars": 339,
+            "stars": 340,
             "topics": [
               "automation",
               "cli",
@@ -2244,8 +2244,8 @@
             "id": 437627701,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-10-28T12:39:52Z",
-            "open_issues": 1,
+            "last_commit": "2026-12-01T20:54:32Z",
+            "open_issues": 2,
             "owner": "amrbashir",
             "repo": "vite-plugin-tauri",
             "stars": 292,
@@ -2325,7 +2325,7 @@
             "id": 588595239,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T14:53:23Z",
+            "last_commit": "2026-12-02T08:50:39Z",
             "open_issues": 0,
             "owner": "ku9nov",
             "repo": "faynoSync",
@@ -2453,7 +2453,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:12:00.350Z",
+    "last_updated": "2026-12-03T00:25:00.622Z",
     "original_repository_info": {
       "archived": false,
       "description": "🚀 Awesome Tauri Apps, Plugins and Resources",
@@ -2465,7 +2465,7 @@
       "open_issues": 41,
       "owner": "tauri-apps",
       "repo": "awesome-tauri",
-      "stars": 8201,
+      "stars": 8202,
       "topics": [
         "awesome",
         "awesome-list",
